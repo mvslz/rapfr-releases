@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T14:39:48.490145Z",
-  "since_date": "2026-11-27",
+  "generated_at": "2026-12-11T23:13:42.409910Z",
+  "since_date": "2026-12-04",
   "releases": [
     {
       "title": "ZushiBoyz vol.1",
@@ -9,6 +9,150 @@
       "url": "https://www.deezer.com/album/285164092",
       "image": "",
       "artist": "Caballero & JeanJass",
+      "category": "caviar"
+    },
+    {
+      "title": "Hello",
+      "type": "single",
+      "release_date": "2026-12-11",
+      "url": "https://www.deezer.com/album/1017165831",
+      "image": "https://cdn-images.dzcdn.net/images/cover/7b0768e4a52961ec7b96542509e8ab4f/1000x1000-000000-80-0-0.jpg",
+      "artist": "Tiakola",
+      "category": "mainstream"
+    },
+    {
+      "title": "Himalaya",
+      "type": "single",
+      "release_date": "2026-12-11",
+      "url": "https://www.deezer.com/album/1160543411",
+      "image": "https://cdn-images.dzcdn.net/images/cover/0e2c58445215f8fe220dde8b4d0600fa/1000x1000-000000-80-0-0.jpg",
+      "artist": "GIMS",
+      "category": "mainstream"
+    },
+    {
+      "title": "DU PAIN ET DES JEUX",
+      "type": "album",
+      "release_date": "2026-12-10",
+      "url": "https://www.deezer.com/album/1164503022",
+      "image": "https://cdn-images.dzcdn.net/images/cover/daadc60d7043eead5de37d9b2f8881bf/1000x1000-000000-80-0-0.jpg",
+      "artist": "Alpha Wann",
+      "category": "caviar"
+    },
+    {
+      "title": "Romanée-Conti",
+      "type": "single",
+      "release_date": "2026-12-10",
+      "url": "https://www.deezer.com/album/1162352452",
+      "image": "https://cdn-images.dzcdn.net/images/cover/3074a9089c8f4a15e830b947ebba3ff6/1000x1000-000000-80-0-0.jpg",
+      "artist": "SCH",
+      "category": "mainstream"
+    },
+    {
+      "title": "Scène de crime",
+      "type": "single",
+      "release_date": "2026-12-10",
+      "url": "https://www.deezer.com/album/1150936221",
+      "image": "https://cdn-images.dzcdn.net/images/cover/35bed577d4465126dace5a4181651231/1000x1000-000000-80-0-0.jpg",
+      "artist": "Heuss L'enfoiré",
+      "category": "mainstream"
+    },
+    {
+      "title": "4ever",
+      "type": "single",
+      "release_date": "2026-12-10",
+      "url": "https://www.deezer.com/album/1162378782",
+      "image": "https://cdn-images.dzcdn.net/images/cover/daf9f226211f768a49e741e832875937/1000x1000-000000-80-0-0.jpg",
+      "artist": "Leto",
+      "category": "mainstream"
+    },
+    {
+      "title": "RAHMA wa SABR",
+      "type": "album",
+      "release_date": "2026-12-10",
+      "url": "https://www.deezer.com/album/1162378712",
+      "image": "https://cdn-images.dzcdn.net/images/cover/daf9f226211f768a49e741e832875937/1000x1000-000000-80-0-0.jpg",
+      "artist": "Zamdane",
+      "category": "niche"
+    },
+    {
+      "title": "Gilet pare-balles",
+      "type": "single",
+      "release_date": "2026-12-10",
+      "url": "https://www.deezer.com/album/1162375662",
+      "image": "https://cdn-images.dzcdn.net/images/cover/daf9f226211f768a49e741e832875937/1000x1000-000000-80-0-0.jpg",
+      "artist": "Zamdane",
+      "category": "niche"
+    },
+    {
+      "title": "J'en rêvais",
+      "type": "single",
+      "release_date": "2026-12-10",
+      "url": "https://www.deezer.com/album/1162375672",
+      "image": "https://cdn-images.dzcdn.net/images/cover/daf9f226211f768a49e741e832875937/1000x1000-000000-80-0-0.jpg",
+      "artist": "Zamdane",
+      "category": "niche"
+    },
+    {
+      "title": "Dandan",
+      "type": "single",
+      "release_date": "2026-12-10",
+      "url": "https://www.deezer.com/album/1162375692",
+      "image": "https://cdn-images.dzcdn.net/images/cover/daf9f226211f768a49e741e832875937/1000x1000-000000-80-0-0.jpg",
+      "artist": "Zamdane",
+      "category": "niche"
+    },
+    {
+      "title": "La fierté de mon papa",
+      "type": "single",
+      "release_date": "2026-12-10",
+      "url": "https://www.deezer.com/album/1162378762",
+      "image": "https://cdn-images.dzcdn.net/images/cover/daf9f226211f768a49e741e832875937/1000x1000-000000-80-0-0.jpg",
+      "artist": "Zamdane",
+      "category": "niche"
+    },
+    {
+      "title": "4ever",
+      "type": "single",
+      "release_date": "2026-12-10",
+      "url": "https://www.deezer.com/album/1162378782",
+      "image": "https://cdn-images.dzcdn.net/images/cover/daf9f226211f768a49e741e832875937/1000x1000-000000-80-0-0.jpg",
+      "artist": "Zamdane",
+      "category": "niche"
+    },
+    {
+      "title": "BALAFRES",
+      "type": "single",
+      "release_date": "2026-12-10",
+      "url": "https://www.deezer.com/album/1157229041",
+      "image": "https://cdn-images.dzcdn.net/images/cover/46d6bfa58f406c68b43ee15511696b65/1000x1000-000000-80-0-0.jpg",
+      "artist": "Khali",
+      "category": "niche"
+    },
+    {
+      "title": "Memento MORI",
+      "type": "single",
+      "release_date": "2026-12-09",
+      "url": "https://www.deezer.com/album/1158992251",
+      "image": "https://cdn-images.dzcdn.net/images/cover/0118df486d3372f8286a2c7ed04211a3/1000x1000-000000-80-0-0.jpg",
+      "artist": "Josman",
+      "category": "caviar"
+    },
+    {
+      "title": "Seventeen Room - Pas comme nous",
+      "type": "single",
+      "release_date": "2026-12-09",
+      "url": "https://www.deezer.com/album/1167400092",
+      "image": "https://cdn-images.dzcdn.net/images/cover/0c4f50bff6ae582f6ce610b6aed24429/1000x1000-000000-80-0-0.jpg",
+      "artist": "Leto",
+      "category": "mainstream"
+    },
+    {
+      "title": "Wifi",
+      "type": "single",
+      "release_date": "2026-12-08",
+      "url": "https://www.deezer.com/album/1157196811",
+      "image": "https://cdn-images.dzcdn.net/images/cover/ce6d54152ec5be77416c385791a67049/1000x1000-000000-80-0-0.jpg",
+      "artist": "Orelsan",
       "category": "caviar"
     },
     {
@@ -46,96 +190,6 @@
       "image": "https://cdn-images.dzcdn.net/images/cover/7f6474872b8b606c648982ebe11aafed/1000x1000-000000-80-0-0.jpg",
       "artist": "GIMS",
       "category": "mainstream"
-    },
-    {
-      "title": "SPLINTER CELL",
-      "type": "single",
-      "release_date": "2026-12-03",
-      "url": "https://www.deezer.com/album/1159850481",
-      "image": "https://cdn-images.dzcdn.net/images/cover/8a2a6d4017ce0b45427809a69c596629/1000x1000-000000-80-0-0.jpg",
-      "artist": "Alpha Wann",
-      "category": "caviar"
-    },
-    {
-      "title": "Xavi/Iniesta",
-      "type": "single",
-      "release_date": "2026-12-03",
-      "url": "https://www.deezer.com/album/1158800261",
-      "image": "https://cdn-images.dzcdn.net/images/cover/5e7892d770f27e5462aa8518cbbd9d66/1000x1000-000000-80-0-0.jpg",
-      "artist": "Jul",
-      "category": "mainstream"
-    },
-    {
-      "title": "Bellissima",
-      "type": "single",
-      "release_date": "2026-12-03",
-      "url": "https://www.deezer.com/album/1158800301",
-      "image": "https://cdn-images.dzcdn.net/images/cover/5e7892d770f27e5462aa8518cbbd9d66/1000x1000-000000-80-0-0.jpg",
-      "artist": "Jul",
-      "category": "mainstream"
-    },
-    {
-      "title": "Medellín",
-      "type": "single",
-      "release_date": "2026-12-03",
-      "url": "https://www.deezer.com/album/1158800341",
-      "image": "https://cdn-images.dzcdn.net/images/cover/5e7892d770f27e5462aa8518cbbd9d66/1000x1000-000000-80-0-0.jpg",
-      "artist": "Jul",
-      "category": "mainstream"
-    },
-    {
-      "title": "On fait pas les fous",
-      "type": "single",
-      "release_date": "2026-12-03",
-      "url": "https://www.deezer.com/album/1158800381",
-      "image": "https://cdn-images.dzcdn.net/images/cover/5e7892d770f27e5462aa8518cbbd9d66/1000x1000-000000-80-0-0.jpg",
-      "artist": "Jul",
-      "category": "mainstream"
-    },
-    {
-      "title": "PLUS JAMAIS (feat. Zamdane)",
-      "type": "single",
-      "release_date": "2026-12-03",
-      "url": "https://www.deezer.com/album/1156258181",
-      "image": "https://cdn-images.dzcdn.net/images/cover/205fef4b3410c5a1fb56c4041987ca41/1000x1000-000000-80-0-0.jpg",
-      "artist": "Zamdane",
-      "category": "niche"
-    },
-    {
-      "title": "Ma Préféree",
-      "type": "single",
-      "release_date": "2026-12-01",
-      "url": "https://www.deezer.com/album/1156165091",
-      "image": "https://cdn-images.dzcdn.net/images/cover/ac1da12d735e5de8c983f83661ef99c9/1000x1000-000000-80-0-0.jpg",
-      "artist": "Jul",
-      "category": "mainstream"
-    },
-    {
-      "title": "SELECT",
-      "type": "single",
-      "release_date": "2026-11-27",
-      "url": "https://www.deezer.com/album/1142258681",
-      "image": "https://cdn-images.dzcdn.net/images/cover/c0a95ff1d9db9b976d1925055c710e6c/1000x1000-000000-80-0-0.jpg",
-      "artist": "Gazo",
-      "category": "mainstream"
-    },
-    {
-      "title": "Rue André Bréchet",
-      "type": "album",
-      "release_date": "2026-11-27",
-      "url": "https://www.deezer.com/album/1153491181",
-      "image": "https://cdn-images.dzcdn.net/images/cover/313822fbc85916e7c815262b98acada6/1000x1000-000000-80-0-0.jpg",
-      "artist": "Leto",
-      "category": "mainstream"
-    },
-    {
-      "title": "SELECT",
-      "type": "single",
-      "release_date": "2026-11-27",
-      "url": "https://www.deezer.com/album/1142258681",
-      "image": "https://cdn-images.dzcdn.net/images/cover/c0a95ff1d9db9b976d1925055c710e6c/1000x1000-000000-80-0-0.jpg",
-      "artist": "Freeze Corleone",
-      "category": "niche"
     }
   ]
 }
